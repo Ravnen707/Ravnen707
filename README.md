@@ -12,6 +12,7 @@ I'm particularly interested in the relationship between software development and
 ---
 
 
+
 ## Technical Skills
 
 ### Core Development
@@ -21,10 +22,15 @@ I'm particularly interested in the relationship between software development and
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square)
 ![MVC](https://img.shields.io/badge/MVC-512BD4?style=flat-square)
 ![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-512BD4?style=flat-square)
+![MVVM](https://img.shields.io/badge/MVVM-512BD4?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Razor](https://img.shields.io/badge/Razor-512BD4?style=flat-square)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
 
 ### Testing & Software Quality
 
@@ -33,8 +39,18 @@ I'm particularly interested in the relationship between software development and
 ![xUnit](https://img.shields.io/badge/xUnit-555555?style=flat-square)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Grafana k6](https://img.shields.io/badge/Grafana_k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Coverlet](https://img.shields.io/badge/Coverlet-512BD4?style=flat-square)
+![ReportGenerator](https://img.shields.io/badge/ReportGenerator-512BD4?style=flat-square)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-25A162?style=flat-square)
+![Integration Testing](https://img.shields.io/badge/Integration_Testing-25A162?style=flat-square)
+![E2E Testing](https://img.shields.io/badge/E2E_Testing-25A162?style=flat-square)
 ![Regression Testing](https://img.shields.io/badge/Regression_Testing-555555?style=flat-square)
+![Load Testing](https://img.shields.io/badge/Load_Testing-7D64FF?style=flat-square)
 ![Test Automation](https://img.shields.io/badge/Test_Automation-25A162?style=flat-square)
+![Code Coverage](https://img.shields.io/badge/Code_Coverage-25A162?style=flat-square)
+![Static Code Analysis](https://img.shields.io/badge/Static_Code_Analysis-4E9BCD?style=flat-square)
 
 ### Backend & API Development
 
@@ -43,6 +59,8 @@ I'm particularly interested in the relationship between software development and
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
 ![WolverineFx](https://img.shields.io/badge/WolverineFx-512BD4?style=flat-square)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![RPC](https://img.shields.io/badge/RPC-009688?style=flat-square)
+![Dependency Injection](https://img.shields.io/badge/Dependency_Injection-512BD4?style=flat-square)
 
 ### Databases & Data Management
 
@@ -53,17 +71,40 @@ I'm particularly interested in the relationship between software development and
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![H2 Database](https://img.shields.io/badge/H2_Database-003B57?style=flat-square)
+![Database Migrations](https://img.shields.io/badge/Database_Migrations-336791?style=flat-square)
+![Database Backups](https://img.shields.io/badge/Database_Backups-336791?style=flat-square)
+![Row Level Security](https://img.shields.io/badge/Row_Level_Security-4169E1?style=flat-square)
 
 ### Development Tools & DevOps
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitHub CLI](https://img.shields.io/badge/GitHub_CLI-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Projects](https://img.shields.io/badge/GitHub_Projects-181717?style=flat-square&logo=github&logoColor=white)
 ![Rider](https://img.shields.io/badge/JetBrains_Rider-000000?style=flat-square&logo=rider&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square)
+![NuGet](https://img.shields.io/badge/NuGet-004880?style=flat-square&logo=nuget&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![WSL](https://img.shields.io/badge/WSL-0078D4?style=flat-square)
+![Release Management](https://img.shields.io/badge/Release_Management-2088FF?style=flat-square)
+
+### Batch Processing & Automation
+
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Batch Processing](https://img.shields.io/badge/Batch_Processing-555555?style=flat-square)
+![Job Orchestration](https://img.shields.io/badge/Job_Orchestration-EE0000?style=flat-square)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-2088FF?style=flat-square)
+![Backup Automation](https://img.shields.io/badge/Backup_Automation-336791?style=flat-square)
+![Failure Recovery](https://img.shields.io/badge/Failure_Recovery-555555?style=flat-square)
 
 <details>
 <summary><b>Additional Technologies & Experience</b></summary>
@@ -79,13 +120,23 @@ I'm particularly interested in the relationship between software development and
 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
-![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
+![Lombok](https://img.shields.io/badge/Lombok-BC4521?style=flat-square)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![DevExtreme](https://img.shields.io/badge/DevExtreme-FF7200?style=flat-square)
 ![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square)
 ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square)
+
+### Mobile Development & Distribution
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Android SDK](https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=white)
+![ADB](https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white)
+![APK Signing](https://img.shields.io/badge/APK_Signing-3DDC84?style=flat-square)
+![Application Distribution](https://img.shields.io/badge/Application_Distribution-555555?style=flat-square)
 
 ### Additional Tools & Cloud Platforms
 
@@ -94,6 +145,7 @@ I'm particularly interested in the relationship between software development and
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Maven](https://img.shields.io/badge/Apache_Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![GIS](https://img.shields.io/badge/GIS-4CAF50?style=flat-square)
 
@@ -109,8 +161,12 @@ I'm particularly interested in the relationship between software development and
 ![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=flat-square)
 ![TDD](https://img.shields.io/badge/Test_Driven_Development-25A162?style=flat-square)
 ![XP](https://img.shields.io/badge/Extreme_Programming-555555?style=flat-square)
+![Code Review](https://img.shields.io/badge/Code_Review-2088FF?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-512BD4?style=flat-square)
+![Separation of Concerns](https://img.shields.io/badge/Separation_of_Concerns-512BD4?style=flat-square)
 
 </details>
+
 
 My strongest technical foundation is C# and .NET, with NUnit as my preferred testing framework. I am currently expanding my experience with Playwright and xUnit.
 
